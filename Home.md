@@ -1,1 +1,1 @@
-Welcome to the PointStore wiki!
+Bem vindo a PointStore wiki!
